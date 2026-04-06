@@ -1,0 +1,298 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "keybindings": 
+    [
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "newTabMenu": 
+    [
+        {
+            "icon": null,
+            "profile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+            "type": "profile"
+        },
+        {
+            "icon": null,
+            "profile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+            "type": "profile"
+        },
+        {
+            "icon": null,
+            "profile": "{7e975729-eaa3-4eda-a19d-4bc9be10527f}",
+            "type": "profile"
+        },
+        {
+            "type": "separator"
+        },
+        {
+            "allowEmpty": false,
+            "entries": 
+            [
+                {
+                    "icon": null,
+                    "profile": "{fa5ea296-6818-4f8d-97b6-b5e0dda1b0d6}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{2446b62b-1279-4729-9690-30acbf6cbb4d}",
+                    "type": "profile"
+                }
+            ],
+            "icon": "D:\\Baphosimb.svg.png",
+            "inline": "never",
+            "name": "SSH",
+            "type": "folder"
+        },
+        {
+            "type": "separator"
+        },
+        {
+            "allowEmpty": false,
+            "entries": 
+            [
+                {
+                    "icon": null,
+                    "profile": "{398d4a22-7802-5051-8c8d-cf771177811e}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{17bf3de4-5353-5709-bcf9-835bd952a95e}",
+                    "type": "profile"
+                }
+            ],
+            "icon": "D:\\Tux.png",
+            "inline": "never",
+            "name": "WSL",
+            "type": "folder"
+        },
+        {
+            "type": "separator"
+        },
+        {
+            "allowEmpty": false,
+            "entries": 
+            [
+                {
+                    "icon": null,
+                    "profile": "{e3a55409-9ead-538b-a340-b71df79e3384}",
+                    "type": "profile"
+                },
+                {
+                    "icon": null,
+                    "profile": "{162d5dd2-6e8f-5bc6-8901-0fefdac5e572}",
+                    "type": "profile"
+                }
+            ],
+            "icon": "D:\\WSL\\vs.png",
+            "inline": "never",
+            "name": "VS 2022",
+            "type": "folder"
+        },
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": 
+        {
+            "backgroundImage": "D:\\terminal-background-pipboy.png",
+            "colorScheme": "green mono",
+            "cursorColor": "#16C60C",
+            "rightClickContextMenu": true,
+			"experimental.repositionCursorWithMouse": true,
+            "startingDirectory": "%USERPROFILE%"
+        },
+        "list": 
+        [
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": true,
+                "name": "Windows PowerShell"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt",
+                "tabColor": "#000000"
+            },
+            {
+                "commandline": "pwsh",
+                "cursorShape": "doubleUnderscore",
+                "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt3.hlsl",
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "icon": "D:\\WSL\\pwsh.png",
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore",
+                "tabColor": "#1A5BE8",
+                "unfocusedAppearance": 
+                {
+                    "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt4.hlsl"
+                }
+            },
+            {
+                "commandline": "pwsh",
+                "cursorShape": "doubleUnderscore",
+                "elevate": true,
+                "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt3.hlsl",
+                "guid": "{7e975729-eaa3-4eda-a19d-4bc9be10527f}",
+                "hidden": false,
+                "icon": "D:\\WSL\\pwsh_admin.png",
+                "name": "PowerShell Administrator",
+                "tabColor": "#ED1123",
+                "unfocusedAppearance": 
+                {
+                    "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt4.hlsl"
+                }
+            },
+            {
+                "commandline": "C:/msys64/msys2_shell.cmd -defterm -here -no-start -msys",
+                "font": 
+                {
+                    "face": "Lucida Console",
+                    "size": 9
+                },
+                "guid": "{71160544-14d8-4194-af25-d05feeac7233}",
+                "hidden": false,
+                "icon": "C:/msys64/msys2.ico",
+                "name": "MSYS2",
+                "startingDirectory": "C:/msys64/home/%USERNAME%"
+            },
+            {
+                "cursorShape": "emptyBox",
+                "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt2.hlsl",
+                "guid": "{398d4a22-7802-5051-8c8d-cf771177811e}",
+                "hidden": false,
+                "icon": "D:\\WSL\\archlinux.png",
+                "name": "WSL Archlinux",
+                "source": "Windows.Terminal.Wsl",
+                "tabColor": "#1793D1",
+                "unfocusedAppearance": 
+                {
+                    "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt.hlsl"
+                }
+            },
+            {
+                "cursorShape": "emptyBox",
+                "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt2.hlsl",
+                "guid": "{17bf3de4-5353-5709-bcf9-835bd952a95e}",
+                "hidden": false,
+                "icon": "D:\\WSL\\ubuntu.png",
+                "name": "WSL Ubuntu-22.04",
+                "source": "Windows.Terminal.Wsl",
+                "tabColor": "#E95420",
+                "unfocusedAppearance": 
+                {
+                    "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt.hlsl"
+                }
+            },
+            {
+                "commandline": "ssh -p 666 beelzebud@Vault-666",
+                "cursorShape": "vintage",
+                "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt2.hlsl",
+                "experimental.repositionCursorWithMouse": true,
+                "guid": "{fa5ea296-6818-4f8d-97b6-b5e0dda1b0d6}",
+                "hidden": false,
+                "icon": "D:\\Baphosimb.svg.png",
+                "name": "SSH Vault-666",
+                "tabColor": "#16C60C",
+                "unfocusedAppearance": 
+                {
+                    "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt.hlsl"
+                }
+            },
+            {
+                "commandline": "ssh -p 666 deck@Steamdeck",
+                "cursorShape": "vintage",
+                "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt2.hlsl",
+                "guid": "{2446b62b-1279-4729-9690-30acbf6cbb4d}",
+                "hidden": false,
+                "icon": "D:\\WSL\\steamdeck.png",
+                "name": "SSH Steamdeck",
+                "tabColor": "#3954DB",
+                "unfocusedAppearance": 
+                {
+                    "experimental.pixelShaderPath": "C:\\Users\\Beelz\\AppData\\Local\\Microsoft\\Windows Terminal\\crt.hlsl"
+                }
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": true,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{162d5dd2-6e8f-5bc6-8901-0fefdac5e572}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 2022",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{e3a55409-9ead-538b-a340-b71df79e3384}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 2022",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{e67460ec-08c8-5780-b56b-40c375e78935}",
+                "hidden": true,
+                "name": "Developer Command Prompt for VS 2017",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}",
+                "hidden": true,
+                "name": "Ubuntu 22.04.5 LTS",
+                "source": "CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc"
+            }
+        ]
+    },
+    "schemes": 
+    [
+        {
+            "background": "#000000",
+            "black": "#000000",
+            "blue": "#000080",
+            "brightBlack": "#808080",
+            "brightBlue": "#0000FF",
+            "brightCyan": "#00FFFF",
+            "brightGreen": "#00FF00",
+            "brightPurple": "#FF00FF",
+            "brightRed": "#FF0000",
+            "brightWhite": "#FFFFFF",
+            "brightYellow": "#FFFF00",
+            "cursorColor": "#0FB00E",
+            "cyan": "#008080",
+            "foreground": "#21C010",
+            "green": "#008000",
+            "name": "green mono",
+            "purple": "#800080",
+            "red": "#800000",
+            "selectionBackground": "#FFFFFF",
+            "white": "#C0C0C0",
+            "yellow": "#808000"
+        }
+    ],
+    "themes": []
+}
